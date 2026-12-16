@@ -1,0 +1,12 @@
+Operating system: Windows 11 Version:26H2 (OS Build 26300.9974)
+Python version: Python 3.13.17
+VS Code version: 1.149.0
+
+Interpreter session: C:\Users\user\Desktop\python_work\My-backend-journey->python
+Python 3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license" for more information.
+>>> print("Hello Python interpreter!")
+Hello Python interpreter!
+>>> print("I am learning Python for back-end development.")
+I am learning Python for back-end development.
+>>> exit()
