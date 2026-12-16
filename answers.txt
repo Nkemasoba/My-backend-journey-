@@ -1,0 +1,15 @@
+1.The >>> means I'm currently inside python and it's running in the terminal.
+
+2.Running the python code in the terminal means the essence isn't to save the work but learn while in and editor you can save.
+
+3.It requires at least a python 3.9 I downloaded a python 3.13.17
+
+4.Thats because scripts of python exist in the system and it was python 2 that was used so the system considers python as python 2 not 3 
+
+5.IT tells it the file is written in python
+
+6. This is because in terminal space means to run something and also some systems interpret lowercase and uppercase differently.
+
+7.A traceback is like an error report that can help you identify why the program might not be working.
+
+8.The cd command is to change directory,dir(for windows) and ls(for Mac Os and linux) show the folder you're in currently 
