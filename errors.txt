@@ -1,0 +1,31 @@
+Typo A
+Code:Print("Hello Python world!")
+Result:NameError: name 'Print' is not defined. Did you mean: 'print'?
+Explaination:The P in the print statement starts with a capitall leter and its no longer a reserved variable.
+
+Typo B
+Code:print("Hello Python world!)
+Result:SyntaxError: unterminated string literal (detected at line 3)
+Explaination:I removed the ending quotation mark so python could'nt tell when the textt ended.
+
+Typo C
+Code: print("Hello Python world!"
+Result:SyntaxError: '(' was never closed
+Explaination: Removing the closing bracket made the line incomplete and python could not run it.
+
+
+Typo D
+Code:prnt("Hello Python world!")
+Result:NameError: name 'prnt' is not defined. Did you mean: 'print'?
+Explaination:Leaving out the i in print makes the file unrecognisable to python
+
+Typo E
+Code:print("Helo Python world!")
+Result:Helo Python world!
+Explaination:Even though one "l" is missing from hello but the code is till valid because python doesn't check for errors in a print statement.
+
+
+Typo F
+Code:print"Hello Python world"
+Result:SyntaxError: Missing parentheses in call to 'print'. Did you mean print(...)?
+Explaination:Keeping both brackets out makes the line not valid for how a print statement should be written in python.

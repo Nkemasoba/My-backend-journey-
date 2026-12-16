@@ -13,3 +13,7 @@
 7.A traceback is like an error report that can help you identify why the program might not be working.
 
 8.The cd command is to change directory,dir(for windows) and ls(for Mac Os and linux) show the folder you're in currently 
+
+9.Python allowed Helo and printed without no error because it doesn't check for errors nor syntax as long as the printf format is ok.
+
+10. It showed name error because the print was spelled wrongly then and syntax error was displayed where the print syntax was wrong.
