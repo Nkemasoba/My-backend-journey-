@@ -10,3 +10,23 @@ Hello Python interpreter!
 >>> print("I am learning Python for back-end development.")
 I am learning Python for back-end development.
 >>> exit()
+
+Terminal run:
+PS C:\Users\user\Desktop\python_work\My-backend-journey-> dir              
+            
+
+    Directory: C:\Users\user\Desktop\python_work\My-backend-journey-
+
+
+Mode                 LastWriteTime         Length Name                    
+----                 -------------         ------ ----                    
+-a----        16/12/2026  10:52 AM            828 answers.txt             
+-a----        16/12/2026   9:22 AM              0 banner.py               
+-a----        16/12/2026  10:01 AM            568 environment.txt         
+-a----        16/12/2026   9:22 AM              0 errors.txt              
+-a----        16/12/2026  11:52 AM             30 hello_world.py          
+-a----        16/12/2026   9:22 AM              0 ideas.md                
+
+
+PS C:\Users\user\Desktop\python_work\My-backend-journey-> python hello_world.py
+Hello Python world!
