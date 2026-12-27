@@ -1,3 +1,4 @@
-a=23
-b=45
-print(a+b)
+name = "Alice is my friend"
+print(name)
+name = "Bob is my friend"
+print(name)
